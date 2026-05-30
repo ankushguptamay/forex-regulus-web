@@ -18,8 +18,11 @@ helmet · compression · morgan + winston · express-rate-limit · dotenv · cor
 ```
 npm install
 cp .env.example .env          # fill DB creds + JWT secrets
-npm run db:create
-npm run db:migrate
+npm run db:create         # create database
+npm run db:migrate        # Run migration
+npm run db:drop           # drop database
+npm run db:migrate:create -- <name>    # create new migration 
+npm run db:migrate:undo     # roll back     
 npm run db:seed               # creates the default admin
 npm run dev
 ```
